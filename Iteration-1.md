@@ -17,6 +17,6 @@ totalBundleCost = sum of bundles.price * bundles.DISCOUNT<br>
 ## UI MockUp<br>
 https://www.figma.com/file/4hyB6ShsSYjz2EmjLbXCZq/223-UI?node-id=0%3A1 <br>
 ## UML Diagram<br>
-<img src="UML DIagram Iteration1.png"
+<img src="https://github.com/F2021-ECSE223/ecse223-group-project-p3/blob/f5eb8a41e145e741ac10cb51ce6b842496da89a3/UML%20DIagram%20Iteration1.png"
      alt="UML Diagram Iteration1"/>
 
