@@ -1,4 +1,4 @@
-## Constraints:<br>
+## Constraints<br>
 For each ClimbingWeek:<br>
 If (safeOrNot == False) implies number = 0<br>
 <br>
