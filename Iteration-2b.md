@@ -8,7 +8,7 @@ https://github.com/F2021-ECSE223/ecse223-group-project-p3/commit/9c75bf8e284235c
 <br>ClimbSafeFeatureSet3Controller -> Sebastien Cantin<br>
 <br>ClimbSafeFeatureSet4Controller -> Romen Poirier Taksev<br>
 <br>ClimbSafeFeatureSet5Controller -> Rooshnie Velautham<br>
-<br>ClimbSafeFeatureSet6Controller -> Abhijeet Praveenr<br>
+<br>ClimbSafeFeatureSet6Controller -> Abhijeet Praveen<br>
 
 
 
