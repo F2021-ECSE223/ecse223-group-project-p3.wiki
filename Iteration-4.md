@@ -6,4 +6,4 @@
 <br> Register, Update, Delete Guide, Trip Management-> Sebastien Cantin<br>
 <br>Add, Update, Delete Equipment-> Romen Poirier Taksev<br>
 <br>Add, Update, Delete Equipment Bundle-> Rooshnie Velautham<br>
-<br>Assignment, Trip Management-> Abhijeet Praveen<br>
+<br>View and Initiate Assignment, Trip Management-> Abhijeet Praveen<br>
