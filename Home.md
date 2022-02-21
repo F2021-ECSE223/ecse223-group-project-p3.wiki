@@ -1,6 +1,6 @@
 # Welcome to Group 03's ClimbSafe Application Wiki
 
-Course Name Number: ECSE 223 Model-Based Programming
+Course: ECSE 223 Model-Based Programming
 
 Term: Fall 2021
 
